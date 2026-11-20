@@ -4,6 +4,8 @@ A mobile-first website template for independent health and care practitioners 鈥
 
 **Sections:** Hero with Book + Call 路 Services with durations & prices 路 How it works 路 About with credentials 路 Service area & hours 路 Testimonials 路 Fees & insurance 路 FAQ 路 Call-back form
 
+**Setting up a new client? Start with [SETUP.md](SETUP.md):** what to ask the client for.
+
 ## Quick start
 
 ```sh
